@@ -12,13 +12,31 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
 
   {: .block}
 
-  - **[How Robust Is Multimodal Claim Verification to LLM Rewriting?](https://arxiv.org/abs/2610.02841)**\\
-    Yun-Ang Wu, Xanh Ho, Andre Greiner-Petter, Sunisth Kumar, Tian Cheng Xia, **Florian Boudin**, Akiko Aizawa.\\
-    *Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP).*
+  - **[Overview of the NTCIR-19 SciClaimEval Task: Cross-modal Claim Verification in Scientific Papers](https://arxiv.org/abs/2611.06090).**\\
+    Xanh Ho, André Greiner-Petter, **Florian Boudin**, Yun-Ang Wu, Sunisth Kumar, Tian Cheng Xia, Hiba Akbi, Tim Schopf, Akiko Aizawa.\\
+    *NTCIR-19 Conference.*\\
+    <span class="links">
+      [[arXiv](https://arxiv.org/abs/2611.06090),
+      [website](https://sciclaimeval.github.io/)]
+    </span>
 
-  - **[Encoded but Not Routed: Explaining the Table-Chart Gap in Scientific Claim Verification](https://arxiv.org/pdf/2606.01679)**\\
-    Sunisth Kumar, Xanh Ho, Tim Schopf, Andre Greiner-Petter, **Florian Boudin**, Akiko Aizawa.\\
-    *Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP) - Findings.*
+  - **[How Robust Is Multimodal Claim Verification to LLM Rewriting?](https://aclanthology.org/2026.aacl-long.14.pdf).**\\
+    Yun-Ang Wu, Xanh Ho, André Greiner-Petter, Sunisth Kumar, Tian Cheng Xia, **Florian Boudin**, Akiko Aizawa.\\
+    *Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP).*\\
+    <span class="links">
+      [[paper](https://aclanthology.org/2026.aacl-long.14.pdf),
+      [bib](https://aclanthology.org/2026.aacl-long.14.bib),
+      [arXiv](https://arxiv.org/abs/2610.02841)]
+    </span>
+
+  - **[Encoded but Not Routed: Explaining the Table-Chart Gap in Scientific Claim Verification](https://aclanthology.org/2026.findings-aacl.185.pdf).**\\
+    Sunisth Kumar, Xanh Ho, Tim Schopf, André Greiner-Petter, **Florian Boudin**, Akiko Aizawa.\\
+    *Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP) - Findings.*\\
+    <span class="links">
+      [[paper](https://aclanthology.org/2026.findings-aacl.185.pdf),
+      [bib](https://aclanthology.org/2026.findings-aacl.185.bib),
+      [arXiv](https://arxiv.org/abs/2606.01679)]
+    </span>
 
   - **[Identifying Where Large Language Models Struggle in Answering Complex Questions](https://aclanthology.org/2026.gem-main.11.pdf).**\\
   Xanh Ho, **Florian Boudin**, Saku Sugawara, Khoa Duong, Akiko Aizawa.\\
@@ -60,7 +78,7 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
     </span>
 
   - **[SciClaimEval: Cross-modal Claim Verification in Scientific Papers](https://aclanthology.org/2026.lrec-1.864.pdf).**\\
-    Xanh Ho, Yun-Ang Wu, Sunisth Kumar, Tian Cheng Xia, **Florian Boudin**, Andre Greiner-Petter, Akiko Aizawa.\\
+    Xanh Ho, Yun-Ang Wu, Sunisth Kumar, Tian Cheng Xia, **Florian Boudin**, André Greiner-Petter, Akiko Aizawa.\\
     *Language Resources and Evaluation Conference (LREC).*\\
     <span class="links">
       [[paper](https://aclanthology.org/2026.lrec-1.864.pdf),

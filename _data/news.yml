@@ -1,6 +1,15 @@
 # News items, newest first. The home page shows the first 5;
 # the /news/ page shows all of them. Text can use Markdown links.
 
+- date: 2026-12-08
+  text: "Our [SciClaimEval](https://sciclaimeval.github.io/) pilot task on the verification of scientific claims against tables and figures will be held at the [NTCIR-19 conference](https://research.nii.ac.jp/ntcir/ntcir-19/), NII, Tokyo, December 8-10."
+
+- date: 2026-12-01
+  text: "The [SLANG](https://www.inria.fr/en/slang) Inria project-team on specialized-domain NLP has started."
+
+- date: 2026-12-01
+  text: "Two new Ph.D. students joined: Yannis Chupin (scientific claim verification) and Emile Alexandre (consistency in scientific texts). Welcome!"
+
 - date: 2026-10-06
   text: "Two papers on scientific claim verification accepted at [AACL-IJCNLP 2026](https://2026.aaclnet.org/)."
 
