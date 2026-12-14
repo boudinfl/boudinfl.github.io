@@ -63,7 +63,8 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
       [[paper](https://aclanthology.org/2026.findings-acl.178.pdf),
       [bib](https://aclanthology.org/2026.findings-acl.178.bib),
       [data](https://huggingface.co/datasets/taln-ls2n/ARRContributions),
-      [model](https://huggingface.co/taln-ls2n/ContriBERT-ACL)]
+      [model](https://huggingface.co/taln-ls2n/ContriBERT-ACL),
+      [hal](https://hal.science/hal-05625087)]
     </span>
 
   - **[EarlySciRev: A Dataset of Early-Stage Scientific Revisions Extracted from LaTeX Writing Traces](https://aclanthology.org/2026.nslp-1.12.pdf).**\\
@@ -93,7 +94,8 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
     <span class="links">
       [[paper](https://aclanthology.org/2026.lrec-1.349.pdf),
        [bib](https://aclanthology.org/2026.lrec-1.349.bib),
-       [arXiv](https://arxiv.org/abs/2602.12989)]
+       [arXiv](https://arxiv.org/abs/2602.12989),
+       [hal](https://hal.science/hal-05759991)]
     </span>
 
   - **[Format Matters: The Robustness of Multimodal LLMs in Reviewing Evidence from Tables and Charts](https://ojs.aaai.org/index.php/AAAI/article/view/40361/44322).**\\
@@ -112,11 +114,11 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
       [[paper](https://talnarchives.atala.org/TALN/TALN-2026/24.pdf)]
     </span>
 
-  - **[Recommandation séquentielle pour les articles scientifiques](https://hal.science/hal-05708489).**\\
+  - **[Recommandation séquentielle pour les articles scientifiques](https://hal.science/hal-05708491).**\\
     Julien Aubert-Béduchaud, **Florian Boudin**, Akiko Aizawa, Béatrice Daille, Richard Dufour.\\
     *Atelier sur l’Analyse et Recherche de Textes Scientifiques (ARTS).* \\
     <span class="links">
-      [[hal](https://hal.science/hal-05708489)]
+      [[hal](https://hal.science/hal-05708491)]
     </span>
 
   - **[NaviTerm Scientific Article Search : Un outil de recommandation séquentielle d'article scientifique basé sur l'historique de lecture](https://hal.science/hal-05708489).**\\
