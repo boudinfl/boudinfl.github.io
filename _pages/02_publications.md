@@ -35,7 +35,8 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
     <span class="links">
       [[paper](https://aclanthology.org/2026.findings-aacl.185.pdf),
       [bib](https://aclanthology.org/2026.findings-aacl.185.bib),
-      [arXiv](https://arxiv.org/abs/2606.01679)]
+      [arXiv](https://arxiv.org/abs/2606.01679),
+      [hal](https://hal.science/hal-05907783)]
     </span>
 
   - **[Identifying Where Large Language Models Struggle in Answering Complex Questions](https://aclanthology.org/2026.gem-main.11.pdf).**\\
@@ -44,7 +45,8 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
   <span class="links">
       [[paper](https://aclanthology.org/2026.gem-main.11.pdf),
       [bib](https://aclanthology.org/2026.gem-main.11.bib),
-      [data](https://github.com/Alab-NII/complex_ques_decomposition)]
+      [data](https://github.com/Alab-NII/complex_ques_decomposition),
+      [hal](https://hal.science/hal-05907775)]
   </span>
 
   - **[Reassessing Extractive QA Datasets at Scale: LLM-as-a-Judge and In-Depth Analyses](https://aclanthology.org/2026.gem-main.9.pdf).**\\
@@ -53,7 +55,8 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
   <span class="links">
       [[paper](https://aclanthology.org/2026.gem-main.9.pdf),
       [bib](https://aclanthology.org/2026.gem-main.9.bib),
-      [data](https://github.com/Alab-NII/llm-judge-extract-qa)]
+      [data](https://github.com/Alab-NII/llm-judge-extract-qa),
+      [hal](https://hal.science/hal-05907770)]
   </span>
 
   - **[Towards Reliable Paper Contributions Annotation in the ACL Rolling Review](https://aclanthology.org/2026.findings-acl.178.pdf).**\\
@@ -85,7 +88,8 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
       [[paper](https://aclanthology.org/2026.lrec-1.864.pdf),
        [bib](https://aclanthology.org/2026.lrec-1.864.bib),
        [arXiv](https://arxiv.org/abs/2602.07621),
-       [shared task](https://sciclaimeval.github.io/)]
+       [shared task](https://sciclaimeval.github.io/),
+       [hal](https://hal.science/hal-05907766)]
     </span>
 
   - **[Evaluating the Homogeneity of Keyphrase Prediction Models](https://aclanthology.org/2026.lrec-1.349.pdf).**\\
@@ -104,7 +108,8 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
     <span class="links">
       [[paper](https://ojs.aaai.org/index.php/AAAI/article/view/40361/44322),
        [arXiv](https://arxiv.org/abs/2511.10075),
-       [code](https://github.com/Alab-NII/tables-vs-charts)]
+       [code](https://github.com/Alab-NII/tables-vs-charts),
+       [hal](https://hal.science/hal-05907742)]
     </span>
 
   - **[Vers une annotation fiable des contributions scientifiques dans les articles soumis à l’ACL Rolling Review](https://talnarchives.atala.org/TALN/TALN-2026/24.pdf).**\\
