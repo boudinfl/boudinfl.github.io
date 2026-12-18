@@ -12,11 +12,12 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
 
   {: .block}
 
-  - **[Overview of the NTCIR-19 SciClaimEval Task: Cross-modal Claim Verification in Scientific Papers](https://arxiv.org/abs/2611.06090).**\\
+  - **[Overview of the NTCIR-19 SciClaimEval Task: Cross-modal Claim Verification in Scientific Papers](https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/01-NTCIR19-OV-SCICLAIMEVAL-HoX.pdf).**\\
     Xanh Ho, André Greiner-Petter, **Florian Boudin**, Yun-Ang Wu, Sunisth Kumar, Tian Cheng Xia, Hiba Akbi, Tim Schopf, Akiko Aizawa.\\
-    *NTCIR-19 Conference.*\\
+    *NTCIR Conference on Evaluation of Information Access Technologies (NTCIR-19).*\\
     <span class="links">
-      [[arXiv](https://arxiv.org/abs/2611.06090),
+      [[paper](https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/01-NTCIR19-OV-SCICLAIMEVAL-HoX.pdf),
+      [arXiv](https://arxiv.org/abs/2611.06090),
       [website](https://sciclaimeval.github.io/)]
     </span>
 
@@ -26,7 +27,8 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
     <span class="links">
       [[paper](https://aclanthology.org/2026.aacl-long.14.pdf),
       [bib](https://aclanthology.org/2026.aacl-long.14.bib),
-      [arXiv](https://arxiv.org/abs/2610.02841)]
+      [arXiv](https://arxiv.org/abs/2610.02841),
+      [hal](https://hal.science/hal-05907787)]
     </span>
 
   - **[Encoded but Not Routed: Explaining the Table-Chart Gap in Scientific Claim Verification](https://aclanthology.org/2026.findings-aacl.185.pdf).**\\
@@ -248,7 +250,8 @@ You can also find my [Google Scholar profile](https://scholar.google.com/citatio
   *Traitement Automatique des Langues Naturelles (TALN).* \\
   <span class="links">
   [[paper](https://aclanthology.org/2025.jeptalnrecital-taln.25.pdf),
-    [bib](https://aclanthology.org/2025.jeptalnrecital-taln.25.bib)]
+    [bib](https://aclanthology.org/2025.jeptalnrecital-taln.25.bib),
+    [hal](https://hal.science/hal-05907716)]
   </span>
 
   - **[ACL-rlg: Un dataset pour la génération de listes de lecture](https://aclanthology.org/2025.jeptalnrecital-trad.2.pdf).**\\
